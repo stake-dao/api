@@ -14,8 +14,3 @@ jobs:
         run: |
           curl --fail --silent --show-error \
             -X POST "${{ vars.STAKE_DAO_HUB }}/update/curve"
- 
-      - name: Trigger Balancer Strategies Data Update
-        run: |
-          curl --fail --silent --show-error \
-            -X POST "${{ vars.STAKE_DAO_HUB }}/update/balancer"
